@@ -1,0 +1,19 @@
+# dScaff scaffolding environment.
+#
+# Create with:
+#   mamba env create -f dscaff_env.yml
+#
+# dScaff itself is not distributed as a conda package. After creating and
+# activating this environment, install it separately:
+#   git clone https://github.com/A-Ionascu/dScaff.git
+name: dscaff_env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - ncbi-datasets-cli
+  - blast
+  - seqkit
+  - samtools
+  - git
+  - unzip

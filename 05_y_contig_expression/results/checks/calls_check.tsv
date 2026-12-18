@@ -1,0 +1,15 @@
+check	value	published_rcq
+Y_contigs	108	104
+Y_bp	26660007	
+Y_contigs_on_CAJHJT010000023.1	105	
+X_contigs	131	126
+X_bp	52342238	
+X_contigs_on_CAJHJT010000023.1	121	
+A_contigs	1178	
+A_bp	392114545	
+A_contigs_on_CAJHJT010000023.1	13	
+unassigned_contigs	8	
+unassigned_bp	14139	
+unassigned_contigs_on_CAJHJT010000023.1	0	
+pcr_contigs_called_Y	8/8	
+moy_contig_CAJHJT010000023.1.48	Y	Y expected

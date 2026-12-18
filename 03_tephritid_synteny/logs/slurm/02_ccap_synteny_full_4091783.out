@@ -1,0 +1,448 @@
+[Tue  8 Sep 18:19:45 BST 2026] PART 1 / Step 1a: Tier A — direct accession downloads...
+  [SKIP] CtxA2 (Y15373.1) already downloaded
+  [SKIP] CtxC1 (Y15374.1) already downloaded
+  [SKIP] CtxC2_CtxD (Y15375.1) already downloaded
+  [SKIP] ctxA_orig (L34403) already downloaded
+  [SKIP] ctxC_orig (L76300) already downloaded
+  [SKIP] Ccs36 (X51342) already downloaded
+  [SKIP] MoY (MK330842) already downloaded
+  [SKIP] Cctra2 (NM_001279408.1) already downloaded
+  [SKIP] Ccace2 (FJ480224.1) already downloaded
+  [SKIP] S15 (Y08911) already downloaded
+  [SKIP] S16 (Y08912) already downloaded
+  [SKIP] S18 (Y08913) already downloaded
+  [SKIP] S19 (Y08914) already downloaded
+
+[Tue  8 Sep 18:19:45 BST 2026] PART 1 / Step 1b: Tier A-coord — direct coordinate extraction (35 genes + 1 whole-scaffold)...
+  [WARNING] NW_004523691 not found in current Ccap_2.1 .fai -- NOT extracting RHG_cluster.
+            This accession is from Papanicolaou2016's own genome release; if the assembly
+            has been re-scaffolded/renamed since, re-derive this scaffold name before
+            hardcoding a replacement here.
+
+[Tue  8 Sep 18:19:48 BST 2026] PART 1 / Step 1e: Tier B — PROVISIONAL esearch fallback (manual verification required)...
+  [PROVISIONAL] Searching NCBI nuccore for: Ache AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for Ache — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: beta_tub AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for beta_tub — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: dp_dark_pupae AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for dp_dark_pupae — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: d4 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for d4 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: P3 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for P3 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: R1 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for R1 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: R4 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for R4 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: DHR3 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for DHR3 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: EcR AND Ceratitis capitata[Organism]
+    [WARNING] efetch for nuccore:577749858 did not return FASTA — discarding
+    Response was: 
+  [PROVISIONAL] Searching NCBI nuccore for: P2 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for P2 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: R3 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for R3 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: e2 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for e2 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: we AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for we — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: or_gene AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for or_gene — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: ye AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for ye — excluded, not fabricated
+  [SKIP] PROVISIONAL_Ccs38 already fetched — re-check /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/chromosome_markers/logs/tier_b_provisional_fetches.log before trusting it
+  [PROVISIONAL] Searching NCBI nuccore for: Vg1 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for Vg1 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: Vg2 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for Vg2 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: CcPS2a AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for CcPS2a — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: dl AND Ceratitis capitata[Organism]
+    [WARNING] efetch for nuccore:577749858 did not return FASTA — discarding
+    Response was: 
+  [PROVISIONAL] Searching NCBI nuccore for: e1 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for e1 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: Ccshi AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for Ccshi — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: st AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for st — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: prm AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for prm — excluded, not fabricated
+  [SKIP] PROVISIONAL_Hsp83 already fetched — re-check /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/chromosome_markers/logs/tier_b_provisional_fetches.log before trusting it
+  [PROVISIONAL] Searching NCBI nuccore for: Hsp23 AND Ceratitis capitata[Organism]
+    [WARNING] efetch for nuccore:577749858 did not return FASTA — discarding
+    Response was: 
+  [PROVISIONAL] Searching NCBI nuccore for: Hsp26 AND Ceratitis capitata[Organism]
+    [WARNING] efetch for nuccore:577749858 did not return FASTA — discarding
+    Response was: 
+  [PROVISIONAL] Searching NCBI nuccore for: Hsp27 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for Hsp27 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: C1 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for C1 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: C4 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for C4 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: Paramyosin AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for Paramyosin — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: S1 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for S1 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: d3 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for d3 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: ds2 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for ds2 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: R2 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for R2 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: ds1 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for ds1 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: d2 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for d2 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: P1 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for P1 — excluded, not fabricated
+  [PROVISIONAL] Searching NCBI nuccore for: CcGm2 AND Ceratitis capitata[Organism]
+    [WARNING] No nuccore hit for CcGm2 — excluded, not fabricated
+
+[INFO] Provisional (Tier B) fetch log: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/chromosome_markers/logs/tier_b_provisional_fetches.log
+[INFO] Provisional gene manifest:      /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/chromosome_markers/sequences/PROVISIONAL_MARKERS.txt
+[ACTION REQUIRED] Review /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/chromosome_markers/logs/tier_b_provisional_fetches.log and confirm each fetched record
+                  is genuinely the gene it claims to be before citing
+                  its mapped position anywhere outside this exploratory plot.
+
+[Tue  8 Sep 18:20:18 BST 2026] PART 1 / Step 1f: Tier Y-candidate — this project's own strict integration candidates...
+[INFO] Tier Y-candidate markers staged: 3
+
+[INFO] Total marker sequences (all tiers, chorion cluster counted once per member): 50
+
+[Tue  8 Sep 18:20:20 BST 2026] PART 1 / Step 2: Mapping markers to all three genomes...
+  Mapping to Ccap2.1...
+    Hits: 49
+    Scaffolds:
+      NW_019376261.1
+      NW_019376264.1
+      NW_019376293.1
+      NW_019376295.1
+      NW_019376300.1
+      NW_019376314.1
+      NW_019376340.1
+      NW_019376375.1
+      NW_019376383.1
+      NW_019376401.1
+      NW_019376403.1
+      NW_019376417.1
+      NW_019376419.1
+      NW_019376433.1
+      NW_019376475.1
+      NW_019376535.1
+      NW_019376613.1
+      NW_019378534.1
+      NW_019378540.1
+      NW_019378542.1
+      NW_019378561.1
+      NW_019378574.1
+      NW_019378582.1
+      NW_019378583.1
+      NW_019378584.1
+      NW_019378585.1
+  Mapping to EGII_3.2.1...
+    Hits: 59
+    Scaffolds:
+      CAJHJT010000001.1
+      CAJHJT010000012.1
+      CAJHJT010000034.1
+      CAJHJT010000045.1
+      CAJHJT010000056.1
+  Mapping to Deschepper...
+    Hits: 52
+    Scaffolds:
+      ScaffoldCc_1__1_contigs__length_106982999
+      ScaffoldCc_2__1_contigs__length_122778147
+      ScaffoldCc_3__1_contigs__length_91678139
+      ScaffoldCc_4__1_contigs__length_86735756
+      ScaffoldCc_6__2_contigs__length_98771167
+
+[Tue  8 Sep 18:21:07 BST 2026] PART 1 / Step 3: Summary of marker positions across genomes...
+Gene                                 Ccap2.1_scaffold:pos    EGII_scaffold:pos           Deschepper_scaffold:pos
+CtxA2                                NW_019376433.1:560908   CAJHJT010000001.1:58284297  ScaffoldCc_2__1_contigs__length_122778147:53805542
+CtxC1                                NW_019376433.1:575789   CAJHJT010000001.1:58298791  ScaffoldCc_2__1_contigs__length_122778147:53820416
+CtxC2_CtxD                           NW_019376433.1:566910   CAJHJT010000001.1:58290160  ScaffoldCc_2__1_contigs__length_122778147:53811546
+ctxA_orig                            not_mapped              not_mapped                  not_mapped
+ctxC_orig                            not_mapped              not_mapped                  not_mapped
+Ccs36                                NW_019376613.1:54596    CAJHJT010000045.1:34554718  ScaffoldCc_4__1_contigs__length_86735756:44252368
+MoY                                  not_mapped              not_mapped                  not_mapped
+Cctra2                               NW_019378584.1:2170507  CAJHJT010000056.1:13298413  ScaffoldCc_6__2_contigs__length_98771167:81804537
+Ccace2                               NW_019376295.1:763806   CAJHJT010000001.1:77831010  ScaffoldCc_2__1_contigs__length_122778147:76537503
+S15                                  NW_019378540.1:17854    CAJHJT010000034.1:6052267   ScaffoldCc_3__1_contigs__length_91678139:63540434
+S16                                  NW_019378540.1:9208     CAJHJT010000034.1:6042611   ScaffoldCc_3__1_contigs__length_91678139:63549909
+S18                                  NW_019378540.1:21186    CAJHJT010000034.1:6055599   ScaffoldCc_3__1_contigs__length_91678139:63536397
+S19                                  not_mapped              not_mapped                  not_mapped
+tsl_LysRS                            NW_019376419.1:531944   CAJHJT010000045.1:62921840  ScaffoldCc_4__1_contigs__length_86735756:22765853
+wp                                   NW_019376417.1:233383   CAJHJT010000045.1:61531827  ScaffoldCc_4__1_contigs__length_86735756:18366155
+white                                NW_019376314.1:276303   CAJHJT010000045.1:13390360  ScaffoldCc_4__1_contigs__length_86735756:70136087
+Pgd                                  NW_019376293.1:2885846  CAJHJT010000045.1:21568283  ScaffoldCc_4__1_contigs__length_86735756:60593021
+Zw                                   NW_019376340.1:355320   CAJHJT010000045.1:67740484  ScaffoldCc_4__1_contigs__length_86735756:29435955
+Sxl                                  NW_019376340.1:727961   CAJHJT010000045.1:68130696  ScaffoldCc_4__1_contigs__length_86735756:29826751
+Ccdor                                NW_019376419.1:1314115  CAJHJT010000045.1:63563524  ScaffoldCc_4__1_contigs__length_86735756:23598508
+Cctra                                NW_019378561.1:3732265  CAJHJT010000034.1:45455651  ScaffoldCc_3__1_contigs__length_91678139:86205966
+Ccdsx                                NW_019376261.1:1548052  CAJHJT010000001.1:84844002  ScaffoldCc_2__1_contigs__length_122778147:85912694
+nanos                                NW_019376403.1:145652   CAJHJT010000001.1:16738841  ScaffoldCc_2__1_contigs__length_122778147:223744
+vasa                                 NW_019376383.1:197450   CAJHJT010000012.1:20111480  ScaffoldCc_1__1_contigs__length_106982999:27640900
+zpg                                  NW_019376375.1:2138040  CAJHJT010000034.1:68825021  ScaffoldCc_3__1_contigs__length_91678139:73990977
+Ccper                                NW_019376293.1:3120947  CAJHJT010000045.1:21326447  ScaffoldCc_4__1_contigs__length_86735756:60833277
+Ccace2_coord                         NW_019376295.1:691974   CAJHJT010000001.1:77798362  ScaffoldCc_2__1_contigs__length_122778147:76497741
+peroxiredoxin1                       NW_019376419.1:887082   CAJHJT010000045.1:63169142  ScaffoldCc_4__1_contigs__length_86735756:23146261
+slipper                              NW_019376264.1:1548577  CAJHJT010000045.1:65615627  ScaffoldCc_4__1_contigs__length_86735756:26876844
+tsl_cand_LOC101458763                NW_019378534.1:371002   CAJHJT010000045.1:65249744  ScaffoldCc_4__1_contigs__length_86735756:26053782
+tsl_cand_LOC101458006                NW_019378582.1:996328   CAJHJT010000045.1:61776353  ScaffoldCc_4__1_contigs__length_86735756:20983015
+tsl_cand_LOC101461787                NW_019376401.1:239053   CAJHJT010000045.1:67076801  ScaffoldCc_4__1_contigs__length_86735756:28773258
+tsl_cand_LOC101455536                NW_019376419.1:1295940  CAJHJT010000045.1:63544841  ScaffoldCc_4__1_contigs__length_86735756:23579821
+tsl_cand_LOC101463496                NW_019378574.1:687618   CAJHJT010000045.1:66230542  ScaffoldCc_4__1_contigs__length_86735756:27783527
+tsl_cand_LOC101450909                NW_019378534.1:2885     CAJHJT010000045.1:64857502  ScaffoldCc_4__1_contigs__length_86735756:25655167
+tsl_cand_LOC101457538                NW_019376340.1:88685    CAJHJT010000045.1:67468835  ScaffoldCc_4__1_contigs__length_86735756:29165893
+tsl_cand_LOC101451089                NW_019378534.1:56281    CAJHJT010000045.1:64909854  ScaffoldCc_4__1_contigs__length_86735756:25712335
+pis                                  NW_019378574.1:685157   CAJHJT010000045.1:66228086  ScaffoldCc_4__1_contigs__length_86735756:27781070
+wds                                  NW_019378534.1:127350   CAJHJT010000045.1:64981275  ScaffoldCc_4__1_contigs__length_86735756:25782569
+sbr                                  NW_019378534.1:230559   CAJHJT010000045.1:65094892  ScaffoldCc_4__1_contigs__length_86735756:25897070
+LOC101455833                         NW_019378542.1:3365401  CAJHJT010000056.1:20466960  ScaffoldCc_6__2_contigs__length_98771167:69978904
+RHG_cluster                          not_mapped              not_mapped                  not_mapped
+Hsp70                                NW_019376475.1:195567   CAJHJT010000012.1:58066679  ScaffoldCc_1__1_contigs__length_106982999:90853577
+Sod2                                 NW_019378583.1:3608026  CAJHJT010000056.1:18154727  ScaffoldCc_6__2_contigs__length_98771167:73463326
+rb                                   NW_019376419.1:309273   CAJHJT010000045.1:62691430  ScaffoldCc_4__1_contigs__length_86735756:22536262
+Sod1                                 NW_019378585.1:8650567  CAJHJT010000034.1:47050384  ScaffoldCc_3__1_contigs__length_91678139:6568312
+PROVISIONAL_Ache                     not_mapped              not_mapped                  not_mapped
+PROVISIONAL_beta_tub                 not_mapped              not_mapped                  not_mapped
+PROVISIONAL_dp_dark_pupae            not_mapped              not_mapped                  not_mapped
+PROVISIONAL_d4                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_P3                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_R1                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_R4                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_DHR3                     not_mapped              not_mapped                  not_mapped
+PROVISIONAL_EcR                      not_mapped              not_mapped                  not_mapped
+PROVISIONAL_P2                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_R3                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_e2                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_we                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_or_gene                  not_mapped              not_mapped                  not_mapped
+PROVISIONAL_ye                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_Ccs38                    NW_019376613.1:47775    CAJHJT010000045.1:34561686  ScaffoldCc_4__1_contigs__length_86735756:44245547
+PROVISIONAL_Vg1                      not_mapped              not_mapped                  not_mapped
+PROVISIONAL_Vg2                      not_mapped              not_mapped                  not_mapped
+PROVISIONAL_CcPS2a                   not_mapped              not_mapped                  not_mapped
+PROVISIONAL_dl                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_e1                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_Ccshi                    not_mapped              not_mapped                  not_mapped
+PROVISIONAL_st                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_prm                      not_mapped              not_mapped                  not_mapped
+PROVISIONAL_Hsp83                    NW_019376535.1:41904    CAJHJT010000034.1:31174447  ScaffoldCc_3__1_contigs__length_91678139:30316588
+PROVISIONAL_Hsp23                    not_mapped              not_mapped                  not_mapped
+PROVISIONAL_Hsp26                    not_mapped              not_mapped                  not_mapped
+PROVISIONAL_Hsp27                    not_mapped              not_mapped                  not_mapped
+PROVISIONAL_C1                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_C4                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_Paramyosin               not_mapped              not_mapped                  not_mapped
+PROVISIONAL_S1                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_d3                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_ds2                      not_mapped              not_mapped                  not_mapped
+PROVISIONAL_R2                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_ds1                      not_mapped              not_mapped                  not_mapped
+PROVISIONAL_d2                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_P1                       not_mapped              not_mapped                  not_mapped
+PROVISIONAL_CcGm2                    not_mapped              not_mapped                  not_mapped
+y_candidate_CAJHJT010000001_1_841_   NW_019376300.1:2228572  CAJHJT010000001.1:35985426  ScaffoldCc_2__1_contigs__length_122778147:23562002
+y_candidate_CAJHJT010000001_1_843_   NW_019376300.1:2252050  CAJHJT010000001.1:36015155  ScaffoldCc_2__1_contigs__length_122778147:23603975
+y_candidate_CAJHJT010000034_1_4981_  NW_019378585.1:6358760  CAJHJT010000034.1:54882795  ScaffoldCc_3__1_contigs__length_91678139:9034413
+
+[Tue  8 Sep 18:21:08 BST 2026] PART 1 / Step 4: R ideogram with chromosome markers...
+[INFO] Markers mapped to Deschepper:
+# A tibble: 43 × 6
+   gene         chr_label chr_confirmed  midpoint  mapq confidence
+   <chr>        <chr>     <chr>             <dbl> <dbl> <chr>     
+ 1 Ccace2       Chr1_X    unconfirmed   76538278     60 Confirmed 
+ 2 Ccace2_coord Chr1_X    unconfirmed   76588012.    60 Confirmed 
+ 3 Ccdor        Chr5      Chr5          23600296.    60 Confirmed 
+ 4 Ccdsx        Chr1_X    unconfirmed   85975738     60 Confirmed 
+ 5 Ccper        Chr5      unconfirmed   60845182     60 Confirmed 
+ 6 Ccs36        Chr5      Chr5          44253336.    60 Confirmed 
+ 7 Cctra        Chr6      Chr6          86207586.    60 Confirmed 
+ 8 Cctra2       Chr4      unconfirmed   81805094.    60 Confirmed 
+ 9 CtxA2        Chr1_X    Chr1_X        53805943     60 Confirmed 
+10 CtxC1        Chr1_X    Chr1_X        53821081     60 Confirmed 
+# ℹ 33 more rows
+
+[INFO] Band-only genes (no sequence, positioned by cited arm/chromosome):
+# A tibble: 35 × 4
+   gene                      chr_label arm    midpoint
+   <chr>                     <chr>     <chr>     <dbl>
+ 1 PROVISIONAL_P3            Chr3      L      8558640.
+ 2 PROVISIONAL_R1            Chr3      L     20683380.
+ 3 PROVISIONAL_R4            Chr3      L     32808120.
+ 4 PROVISIONAL_d4            Chr3      L     44932860.
+ 5 PROVISIONAL_dp_dark_pupae Chr3      R     80237251.
+ 6 PROVISIONAL_DHR3          Chr4      L      7901694.
+ 7 PROVISIONAL_P2            Chr4      L     24692793.
+ 8 PROVISIONAL_R3            Chr4      L     41483892.
+ 9 PROVISIONAL_EcR           Chr4      R     57287279.
+10 PROVISIONAL_e2            Chr4      R     90869477.
+# ℹ 25 more rows
+
+[OK] Ideogram with chromosome markers saved to /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/chromosome_markers 
+
+[Tue  8 Sep 18:21:17 BST 2026] PART 1 / Step 5: Building gene selection audit table...
+[INFO] Gene selection audit written to /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/chromosome_markers/gene_selection_audit.tsv
+[INFO] 96 genes from the literature review master table:
+         USED (mapped in >=1 genome this run): 46
+         NOT USED (excluded or failed to map):  50
+         GAPS (never attempted, needs follow-up): 0
+
+  [OK] CtxA2 (ceratotoxin) (Chr1_X) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=40, EGII_3.2.1=60, Deschepper=60)
+  [OK] CtxC1 (ceratotoxin) (Chr1_X) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] CtxC2/CtxD (ceratotoxin, shared accession) (Chr1_X) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [--] ctxA (original 1990s clone) (Chr1_X) — NOT USED: sequence fetched but did not map to any of the 3 genomes (check minimap2 log)
+  [--] ctxC (original 1990s clone) (Chr1_X) — NOT USED: sequence fetched but did not map to any of the 3 genomes (check minimap2 log)
+  [OK] Ccs36 (chorion gene) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [--] MoY (Maleness-on-the-Y) (ChrY) — NOT USED: sequence fetched but did not map to any of the 3 genomes (check minimap2 log)
+  [OK] Cctra2 (transformer-2) (unconfirmed) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] Ccace2 (acetylcholinesterase, G328A resistance) (unconfirmed) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] S15 (chorion protein s15) (Chr6) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] S16 (chorion protein s16) (Chr6) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] S18 (chorion protein s18) (Chr6) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [--] S19 (chorion protein s19) (Chr6) — NOT USED: sequence fetched but did not map to any of the 3 genomes (check minimap2 log)
+  [OK] tsl (temperature-sensitive lethal) = LysRS (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] wp (white pupae) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] w / white (w+) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] Pgd (6-phosphogluconate dehydrogenase) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] Zw / G6PD (glucose-6-phosphate dehydrogenase) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] Sxl (Sex-lethal) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] Ccdor (deep orange) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] Cctra (transformer) - MASTER SEX-DETERMINATION GENE (Chr6) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] Ccdsx (doublesex), DsxM isoform (unconfirmed) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] nanos (germline determinant) (unconfirmed) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] vasa (germline determinant) (unconfirmed) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] zpg (germline determinant) (unconfirmed) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] Ccper (period) (unconfirmed) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] Ccace2 (coordinate cross-check) (unconfirmed) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] peroxiredoxin 1 (LOC101452328) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] slipper ortholog (LOC101460262) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] LOC101458763 (tsl-region candidate) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] LOC101458006 (tsl-region candidate) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] LOC101461787 (tsl-region candidate) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] LOC101455536 (tsl-region candidate) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] LOC101463496 (tsl-region candidate) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] LOC101450909 (tsl-region candidate) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] LOC101457538 (tsl-region candidate) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] LOC101451089 (tsl-region candidate) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] pis / phosphatidylinositol synthase ortholog (LOC101448597) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] wds / 'will die slowly' ortholog (LOC105664430) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] sbr / nuclear RNA export factor 1 ortholog (LOC101458215) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] LOC101455833 (near Ccdor, NOT the same gene) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [--] RHG cluster: hid, grim, reaper, sickle (Chr6) — NOT USED: expected to be fetched but sequence file missing — check the fetch step's log
+  [--] Adh1/Adh2/Gld (alcohol dehydrogenase x2, glucose dehydrogenase) (Chr2) — NOT USED: Added earlier this session as Chr2 candidates (GariouPapalexiou2002 secondary citation + NCBI db=gene symbol search), then REMOVED: direct minimap2 mapping of each GeneID's own sequence against Deschepper2024 places all three on ScaffoldCc_2 (mapq 60) -- the same scaffold five independently-cited ceratotoxin genes confirm is Chr1(X). The modern NCBI-annotated genes of these names are evidently not the classical paper's Chr2 loci. See v2_gene_tiers.py's EXCLUDED entries for the full record.
+  [OK] Hsp70 (heat shock protein 70) (Chr3) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=39)
+  [OK] Sod2 (superoxide dismutase 2) (Chr4) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] rb (ruby eye) (Chr5) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] Sod1 (superoxide dismutase 1) (Chr6) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [--] Ache (acetylcholinesterase, possibly distinct from Ccace2) (Chr2) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] beta-tub (Chr2) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] dp (dark pupae) (Chr3) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] d4 (Chr3) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] P3 (Chr3) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] R1 (two-site marker, also 5L) (Chr3) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] R4 (two-site marker, also 5L) (Chr3) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] DHR3 (Chr4) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] EcR (Ecdysone receptor) (Chr4) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] P2 (Chr4) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] R3 (Chr4) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] e2 (Chr4) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] we (white eye, classical mutant) (Chr5) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] or (orange-red eye) (Chr5) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] ye (yellow body) (Chr5) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [OK] Ccs38 (chorion gene) (Chr5) — USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [--] Vg1 (vitellogenin) (Chr5) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] Vg2 (vitellogenin) (Chr5) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] CcPS2-alpha / PS2a (integrin) (Chr5) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] dl (Chr5) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] e1 (two-site marker, Chr5+Chr6) (Chr5) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] Ccshi (shibire) (Chr5) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] st (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] prm (protamine) (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [OK] Hsp83 (Chr6) — USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [--] Hsp23 (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] Hsp26 (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] Hsp27 (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] C1 (chorion cDNA) (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] C4 (chorion cDNA) (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] Paramyosin gene (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] S1 (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] d3 (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] ds2 (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] R2 (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] ds1 (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] d2 (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] P1 (Chr6) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] CcGm2 (candidate Y-linked, not confirmed = MoY) (ChrY) — NOT USED: [PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+  [--] wp-linked SNP marker (TaqMan AHMSY8D) (Chr5) — NOT USED: Sim2017. A diagnostic SNP marker, not a gene -- scaffold NW_004523946.1:1,353,742 (a third, different coordinate space from both wp entries above).
+  [--] D53 chromosomal inversion (VIENNA-8 GSS) (Chr5) — NOT USED: Sollazzo2023, structural rearrangement, not a gene.
+  [--] T(X;5) reciprocal translocation (Chr1_X_Chr5) — NOT USED: Caceres2023, structural (Cc TX IPCL-3 D53- GSS strain), not a gene.
+  [--] Y;A translocation breakpoint (VIENNA GSS) (Chr5) — NOT USED: Augustinos2017, structural (t.c. 52A/58B), not a gene.
+  [--] Male-determining factor 'M' (pre-MoY, historical) (ChrY) — NOT USED: Willhoeft1996-2, deletion-mapped region (~15% of Y long arm), superseded in molecular detail by MoY above -- not fetched as a separate sequence.
+  [--] pY56/pY114/pY115 (Y-specific repetitive clones) (ChrY) — NOT USED: Anleitner1992, repetitive elements (not single-copy genes); no specific accessions captured in the v2 extraction.
+  [--] Odorant-binding protein family (48 genes) (unconfirmed) — NOT USED: TorresHuerta2025/Siciliano2014. Individual accessions exist per-gene in those papers' supplementary tables but were not extracted individually in the v2 pipeline -- aggregate only, not fetchable as a single entity.
+  [OK] Y-candidate (y_candidate_CAJHJT010000001_1_841_ TRINITY_DN32316_c0_g1_i2 locus:CAJHJT010000001.1:841 Y-candidate (this project's own integration pipeline)) (ChrY_candidate) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+  [OK] Y-candidate (y_candidate_CAJHJT010000001_1_843_ TRINITY_DN1822_c0_g1_i10 locus:CAJHJT010000001.1:843 Y-candidate (this project's own integration pipeline)) (ChrY_candidate) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=49, Deschepper=60)
+  [OK] Y-candidate (y_candidate_CAJHJT010000034_1_4981_ TRINITY_DN59322_c0_g1_i1 locus:CAJHJT010000034.1:4981 Y-candidate (this project's own integration pipeline)) (ChrY_candidate) — USED: mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+
+[Tue  8 Sep 18:21:17 BST 2026] PART 1 DONE
+Outputs in: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/chromosome_markers/
+  sequences/all_markers.fasta            — all marker sequences (all tiers)
+  sequences/PROVISIONAL_MARKERS.txt      — gene names fetched via Tier B (unverified)
+  logs/tier_b_provisional_fetches.log    — what Tier B actually fetched — REVIEW THIS
+  mapping/markers_vs_*.tsv               — positions in each genome
+  marker_positions_summary.tsv           — cross-genome summary table
+  gene_selection_audit.tsv               — every literature-review gene: used/not used and why
+  deschepper_chromosome_markers.pdf/png  — ideogram with marker ticks
+
+[Tue  8 Sep 18:21:17 BST 2026] PART 2 / Step 1: Filtering scaffolds (per-genome threshold)...
+  Ccap_2.1: 126 scaffolds >= 977Kb, 274Mb total
+  EGII_3.2.1: 6 scaffolds >= 977Kb, 446Mb total
+  Deschepper_2024: 7 scaffolds >= 20Mb, 586Mb total
+
+[Tue  8 Sep 18:21:39 BST 2026] PART 2 / Step 2: Pairwise alignments...
+  Ccap_2.1 vs EGII_3.2.1...
+    Alignments: 69508
+  EGII_3.2.1 vs Deschepper_2024...
+    Alignments: 17269
+
+[Tue  8 Sep 18:29:09 BST 2026] PART 2 / Step 3: Mapping known Y sequences...
+  Ccap_2.1: 0 known Y hits
+  EGII_3.2.1: 10 known Y hits
+    Scaffolds hit:
+    CAJHJT010000023.1
+  Deschepper_2024: 2 known Y hits
+    Scaffolds hit:
+    ScaffoldCc_7__1_contigs__length_43773876
+
+[Tue  8 Sep 18:29:26 BST 2026] PART 2 / Step 3b: Deriving per-scaffold chromosome identity (Deschepper -> EGII -> Ccap_2.1)...
+  Deschepper_2024: 6 scaffolds directly classified
+  EGII_3.2.1: 6 of the scaffolds aligning to a classified Deschepper scaffold reached >= 50% vote share
+  Ccap_2.1: 120 of the scaffolds aligning to a classified EGII_3.2.1 scaffold reached >= 50% vote share
+  Lookup written to /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/ccap_synteny/scaffold_chromosome_lookup.tsv
+  [NOTE] A scaffold absent from this lookup is not misclassified -- it simply has no
+         alignment evidence (yet) reaching the vote-share threshold for any chromosome,
+         and will render as an unclassified (grey) genome-bar segment / ribbon below.
+
+[Tue  8 Sep 18:29:27 BST 2026] PART 2 / Step 4: Building NGenomeSyn input files...
+  Ccap_2.1.len: 126 scaffolds
+  EGII_3.2.1.len: 6 scaffolds
+  Deschepper_2024.len: 7 scaffolds
+  Ccap_2.1_vs_EGII_3.2.1.link: 421 links
+  EGII_3.2.1_vs_Deschepper_2024.link: 765 links
+
+  Config file: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/ccap_synteny/ngenomesyn/ccap_synteny.conf
+
+[Tue  8 Sep 18:29:27 BST 2026] PART 2 / Step 5: Running NGenomeSyn...
+Warining: SVG module in Perl is missing, trying to loading the built-in [SVG.pm]...
+Loading SVG module done
+convert   SVG ---> PNG ...
+Can't find the [ convert ] bin in your $PATH, You shoud install the [convert] First,then:				convert  /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/ccap_synteny/plots/ccap_three_genome_synteny.svg    /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/ccap_synteny/plots/ccap_three_genome_synteny.png  
+	To install convert command :	For Mac OS : [ brew install imagemagick ]
+	For Linux  : [ sudo apt-get install ImageMagick ] or [ sudo yum install ImageMagick ]
+	For NoRoot : [ conda search imagemagick ; conda create -n imagemagick imagemagick ]
+[OK] SVG generated

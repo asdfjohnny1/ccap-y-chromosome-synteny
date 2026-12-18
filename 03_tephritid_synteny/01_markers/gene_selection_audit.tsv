@@ -1,0 +1,96 @@
+Gene	Chromosome	Tier	Status	Reason
+CtxA2 (ceratotoxin)	Chr1_X	TIER_A	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=40, EGII_3.2.1=60, Deschepper=60)
+CtxC1 (ceratotoxin)	Chr1_X	TIER_A	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+CtxC2/CtxD (ceratotoxin, shared accession)	Chr1_X	TIER_A	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+ctxA (original 1990s clone)	Chr1_X	TIER_A	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+ctxC (original 1990s clone)	Chr1_X	TIER_A	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=51, EGII_3.2.1=25, Deschepper=46)
+Ccs36 (chorion gene)	Chr5	TIER_A	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+MoY (Maleness-on-the-Y)	ChrY	TIER_A	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=3)
+Cctra2 (transformer-2)	unconfirmed	TIER_A	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+Ccace2 (acetylcholinesterase, G328A resistance)	unconfirmed	TIER_A	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+S15 (chorion protein s15)	Chr6	TIER_A	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+S16 (chorion protein s16)	Chr6	TIER_A	NOT USED	sequence fetched but did not map to any of the 3 genomes (check minimap2 log)
+S18 (chorion protein s18)	Chr6	TIER_A	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+S19 (chorion protein s19)	Chr6	TIER_A	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+tsl (temperature-sensitive lethal) = LysRS	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+wp (white pupae)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+w / white (w+)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+Pgd (6-phosphogluconate dehydrogenase)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+Zw / G6PD (glucose-6-phosphate dehydrogenase)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+Sxl (Sex-lethal)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+Ccdor (deep orange)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+Cctra (transformer) - MASTER SEX-DETERMINATION GENE	Chr6	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+Ccdsx (doublesex), DsxM isoform	unconfirmed	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+nanos (germline determinant)	unconfirmed	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+vasa (germline determinant)	unconfirmed	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+zpg (germline determinant)	unconfirmed	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+Ccper (period)	unconfirmed	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+Ccace2 (coordinate cross-check)	unconfirmed	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+peroxiredoxin 1 (LOC101452328)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+slipper ortholog (LOC101460262)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+LOC101458763 (tsl-region candidate)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+LOC101458006 (tsl-region candidate)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+LOC101461787 (tsl-region candidate)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+LOC101455536 (tsl-region candidate)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+LOC101463496 (tsl-region candidate)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+LOC101450909 (tsl-region candidate)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+LOC101457538 (tsl-region candidate)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+LOC101451089 (tsl-region candidate)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+pis / phosphatidylinositol synthase ortholog (LOC101448597)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+wds / 'will die slowly' ortholog (LOC105664430)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+sbr / nuclear RNA export factor 1 ortholog (LOC101458215)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+LOC101455833 (near Ccdor, NOT the same gene)	Chr5	TIER_A_COORD	USED	mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+RHG cluster: hid, grim, reaper, sickle	Chr6	TIER_A_COORD	NOT USED	expected to be fetched but sequence file missing — check the fetch step's log
+Ache (acetylcholinesterase, possibly distinct from Ccace2)	Chr2	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+Adh1 (alcohol dehydrogenase)	Chr2	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] sequence fetched but did not map to any of the 3 genomes (check minimap2 log)
+Adh2 (alcohol dehydrogenase)	Chr2	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] sequence fetched but did not map to any of the 3 genomes (check minimap2 log)
+Gld	Chr2	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+beta-tub	Chr2	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+Hsp70	Chr3	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] sequence fetched but did not map to any of the 3 genomes (check minimap2 log)
+dp (dark pupae)	Chr3	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+d4	Chr3	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+P3	Chr3	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+R1 (two-site marker, also 5L)	Chr3	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+R4 (two-site marker, also 5L)	Chr3	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+Sod2	Chr4	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+DHR3	Chr4	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+EcR (Ecdysone receptor)	Chr4	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+P2	Chr4	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+R3	Chr4	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+e2	Chr4	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+we (white eye, classical mutant)	Chr5	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+rb (ruby eye)	Chr5	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+or (orange-red eye)	Chr5	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+ye (yellow body)	Chr5	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+Ccs38 (chorion gene)	Chr5	TIER_B	USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+Vg1 (vitellogenin)	Chr5	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+Vg2 (vitellogenin)	Chr5	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+CcPS2-alpha / PS2a (integrin)	Chr5	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+dl	Chr5	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] sequence fetched but did not map to any of the 3 genomes (check minimap2 log)
+e1 (two-site marker, Chr5+Chr6)	Chr5	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+Ccshi (shibire)	Chr5	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+st	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+prm (protamine)	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+Hsp83	Chr6	TIER_B	USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] mapped in 3/3 genomes (best mapq: Ccap2.1=60, EGII_3.2.1=60, Deschepper=60)
+Sod1	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+Hsp23	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] sequence fetched but did not map to any of the 3 genomes (check minimap2 log)
+Hsp26	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] sequence fetched but did not map to any of the 3 genomes (check minimap2 log)
+Hsp27	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+C1 (chorion cDNA)	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+C4 (chorion cDNA)	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+Paramyosin gene	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+S1	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+d3	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+ds2	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+R2	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+ds1	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+d2	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+P1	Chr6	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+CcGm2 (candidate Y-linked, not confirmed = MoY)	ChrY	TIER_B	NOT USED	[PROVISIONAL — unverified accession, see tier_b_provisional_fetches.log] expected to be fetched but sequence file missing — check the fetch step's log
+wp-linked SNP marker (TaqMan AHMSY8D)	Chr5	EXCLUDED	NOT USED	Sim2017. A diagnostic SNP marker, not a gene -- scaffold NW_004523946.1:1,353,742 (a third, different coordinate space from both wp entries above).
+D53 chromosomal inversion (VIENNA-8 GSS)	Chr5	EXCLUDED	NOT USED	Sollazzo2023, structural rearrangement, not a gene.
+T(X;5) reciprocal translocation	Chr1_X_Chr5	EXCLUDED	NOT USED	Caceres2023, structural (Cc TX IPCL-3 D53- GSS strain), not a gene.
+Y;A translocation breakpoint (VIENNA GSS)	Chr5	EXCLUDED	NOT USED	Augustinos2017, structural (t.c. 52A/58B), not a gene.
+Male-determining factor 'M' (pre-MoY, historical)	ChrY	EXCLUDED	NOT USED	Willhoeft1996-2, deletion-mapped region (~15% of Y long arm), superseded in molecular detail by MoY above -- not fetched as a separate sequence.
+pY56/pY114/pY115 (Y-specific repetitive clones)	ChrY	EXCLUDED	NOT USED	Anleitner1992, repetitive elements (not single-copy genes); no specific accessions captured in the v2 extraction.
+Odorant-binding protein family (48 genes)	unconfirmed	EXCLUDED	NOT USED	TorresHuerta2025/Siciliano2014. Individual accessions exist per-gene in those papers' supplementary tables but were not extracted individually in the v2 pipeline -- aggregate only, not fetchable as a single entity.

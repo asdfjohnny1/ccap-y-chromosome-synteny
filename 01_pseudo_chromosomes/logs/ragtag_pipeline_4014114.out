@@ -1,0 +1,115 @@
+/gpfs/home/jah14xyu/.conda/envs/ragtag_env/bin/ragtag.py
+/gpfs/home/jah14xyu/.conda/envs/ragtag_env/bin/minimap2
+/gpfs/home/jah14xyu/.conda/envs/ragtag_env/bin/samtools
+/gpfs/home/jah14xyu/.conda/envs/ragtag_env/bin/datasets
+/gpfs/home/jah14xyu/.conda/envs/ragtag_env/bin/wget
+/gpfs/home/jah14xyu/.conda/envs/ragtag_env/bin/seqkit
+v2.1.0
+2.31-r1302
+samtools 1.24
+Using htslib 1.24
+Copyright (C) 2026 Genome Research Ltd.
+
+Samtools compilation details:
+    Features:       build=configure curses=yes 
+    CC:             /opt/conda/conda-bld/samtools_1784062141293/_build_env/bin/x86_64-conda-linux-gnu-cc -std=gnu23
+    CPPFLAGS:       -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /gpfs/home/jah14xyu/.conda/envs/ragtag_env/include
+    CFLAGS:         -Wall -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /gpfs/home/jah14xyu/.conda/envs/ragtag_env/include -fdebug-prefix-map=/opt/conda/conda-bld/samtools_1784062141293/work=/usr/local/src/conda/samtools-1.24 -fdebug-prefix-map=/gpfs/home/jah14xyu/.conda/envs/ragtag_env=/usr/local/src/conda-prefix
+    LDFLAGS:        -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/gpfs/home/jah14xyu/.conda/envs/ragtag_env/lib -Wl,-rpath-link,/gpfs/home/jah14xyu/.conda/envs/ragtag_env/lib -L/gpfs/home/jah14xyu/.conda/envs/ragtag_env/lib
+    HTSDIR:         
+    LIBS:           
+    CURSES_LIB:     -ltinfow -lncursesw
+
+HTSlib compilation details:
+    Features:       build=configure libcurl=yes S3=yes GCS=yes libdeflate=yes lzma=yes bzip2=yes plugins=yes plugin-path=/gpfs/home/jah14xyu/.conda/envs/ragtag_env/libexec/htslib htscodecs=1.6.7
+    CC:             /opt/conda/conda-bld/htslib_1783611562234/_build_env/bin/x86_64-conda-linux-gnu-cc -std=gnu23
+    CPPFLAGS:       -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /gpfs/home/jah14xyu/.conda/envs/ragtag_env/include
+    CFLAGS:         -Wall -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -fno-merge-constants -isystem /gpfs/home/jah14xyu/.conda/envs/ragtag_env/include -fdebug-prefix-map=/opt/conda/conda-bld/htslib_1783611562234/work=/usr/local/src/conda/htslib-1.24 -fdebug-prefix-map=/gpfs/home/jah14xyu/.conda/envs/ragtag_env=/usr/local/src/conda-prefix -fvisibility=hidden
+    LDFLAGS:        -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/gpfs/home/jah14xyu/.conda/envs/ragtag_env/lib -Wl,-rpath-link,/gpfs/home/jah14xyu/.conda/envs/ragtag_env/lib -L/gpfs/home/jah14xyu/.conda/envs/ragtag_env/lib -fvisibility=hidden -rdynamic
+
+HTSlib URL scheme handlers present:
+    built-in:	 file, preload, data
+    libcurl:	 gophers, smtp, wss, rtsp, tftp, mqtts, pop3, imaps, pop3s, ws, ftps, ftp, gopher, imap, http, https, sftp, smtps, dict, scp, mqtt, telnet
+    Amazon S3:	 s3+https, s3, s3+http
+    Google Cloud Storage:	 gs+http, gs+https, gs
+    crypt4gh-needed:	 crypt4gh
+    mem:	 mem
+datasets version: 18.36.0
+seqkit v2.13.0
+-rw-r--r-- 1 jah14xyu bio 457M Aug 24 19:13 /gpfs/home/jah14xyu/Postdoc/projects/01_pseudo_chromosomes/RagTag/target_genome/medfly_long_min10kb.fa
+Downloading Deschepper 2024 assemblies...
+  Exists: Ccapitata_DDBJ_100Ngaps.fa
+Downloading B. dorsalis GCF_023373825.1...
+Archive:  B_dorsalis_GCF_023373825.1.zip
+  inflating: README.md               
+  inflating: ncbi_dataset/data/assembly_data_report.jsonl  
+  inflating: ncbi_dataset/data/GCF_023373825.1/GCF_023373825.1_ASM2337382v1_genomic.fna  
+  inflating: ncbi_dataset/data/GCF_023373825.1/genomic.gff  
+  inflating: ncbi_dataset/data/GCF_023373825.1/sequence_report.jsonl  
+  inflating: ncbi_dataset/data/dataset_catalog.json  
+  inflating: md5sum.txt              
+Downloading B. oleae GCF_042242935.1 (X + Y)...
+Archive:  B_oleae_GCF_042242935.1.zip
+  inflating: README.md               
+  inflating: ncbi_dataset/data/assembly_data_report.jsonl  
+  inflating: ncbi_dataset/data/GCF_042242935.1/GCF_042242935.1_idBacOlea1_genomic.fna  
+  inflating: ncbi_dataset/data/GCF_042242935.1/genomic.gff  
+  inflating: ncbi_dataset/data/GCF_042242935.1/sequence_report.jsonl  
+  inflating: ncbi_dataset/data/dataset_catalog.json  
+  inflating: md5sum.txt              
+Downloading B. dorsalis T2T 2025 (X + Y)...
+  WARNING: Could not auto-find T2T accession
+  Check https://www.ncbi.nlm.nih.gov/datasets/genome/?taxon=79154
+  Then rerun: datasets download genome accession <ACCESSION> \
+    --include genome,gff3,seq-report --filename B_dorsalis_T2T_2025.zip
+
+Checking chromosome content of new assemblies...
+
+--- B_oleae_GCF_042242935.1 ---
+  NC_091536.1  chr=?  seq=Chromosome2  len=100,046,240
+  NC_091537.1  chr=?  seq=Chromosome3  len=94,502,084
+  NC_091538.1  chr=?  seq=Chromosome4  len=75,106,396
+  NC_091539.1  chr=?  seq=Chromosome5  len=74,533,652
+  NC_091540.1  chr=?  seq=Chromosome6  len=74,363,869
+  NC_091541.1  chr=?  seq=ChromosomeX  len=38,627,037
+  NC_091542.1  chr=?  seq=ChromosomeY  len=6,026,944
+  NW_027212752.1  chr=?  seq=ctg00000009.1  len=3,060,667
+  NW_027212753.1  chr=?  seq=ctg00000010.1  len=884,415
+  NW_027212754.1  chr=?  seq=ctg00000011.1  len=313,406
+  NW_027212755.1  chr=?  seq=ctg00000012.1  len=179,058
+  NW_027212756.1  chr=?  seq=ctg00000013.1  len=141,748
+  NW_027212757.1  chr=?  seq=ctg00000014.1  len=100,666
+  NW_027212758.1  chr=?  seq=ctg00000015.1  len=98,414
+  NW_027212759.1  chr=?  seq=ctg00000016.1  len=94,924
+  NW_027212760.1  chr=?  seq=ctg00000017.1  len=77,651
+  NW_027212761.1  chr=?  seq=ctg00000019.1  len=64,027
+  NW_027212762.1  chr=?  seq=ctg00000020.1  len=57,159
+  NW_027212763.1  chr=?  seq=ctg00000021.1  len=52,369
+  NW_027212764.1  chr=?  seq=ctg00000022.1  len=48,939
+  NW_027212765.1  chr=?  seq=ctg00000024.1  len=42,293
+  NW_027212766.1  chr=?  seq=ctg00000025.1  len=42,011
+  NW_027212767.1  chr=?  seq=ctg00000026.1  len=40,570
+  NW_027212768.1  chr=?  seq=ctg00000027.1  len=38,016
+  NW_027212769.1  chr=?  seq=ctg00000028.1  len=37,324
+  NW_027212770.1  chr=?  seq=ctg00000029.1  len=37,169
+  NW_027212771.1  chr=?  seq=ctg00000030.1  len=36,000
+  NW_027212772.1  chr=?  seq=ctg00000031.1  len=32,890
+  NW_027212773.1  chr=?  seq=ctg00000032.1  len=32,787
+  NW_027212774.1  chr=?  seq=ctg00000033.1  len=31,030
+  NW_027212775.1  chr=?  seq=ctg00000034.1  len=17,415
+
+Indexing assemblies...
+
+--- /gpfs/home/jah14xyu/Postdoc/projects/01_pseudo_chromosomes/RagTag/references_chromosome_level/B_dorsalis_GCF_023373825.1/ncbi_dataset/data/GCF_023373825.1/GCF_023373825.1_ASM2337382v1_genomic.fna ---
+  530326621 bp across 587 sequences
+  Top sequences:
+    NC_064303.1                              114943187 bp
+    NC_064304.1                              106640461 bp
+    NC_064305.1                              93297747 bp
+    NC_064306.1                              74755765 bp
+    NC_064307.1                              74733959 bp
+    NC_064308.1                              42482483 bp
+    NW_026038058.1                           550000 bp
+    NW_026038059.1                           469134 bp
+    NW_026038060.1                           377000 bp
+    NW_026038061.1                           353622 bp

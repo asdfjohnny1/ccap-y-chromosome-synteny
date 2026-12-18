@@ -1,0 +1,20 @@
+# Genome download and synteny environment.
+#
+# Create with:
+#   mamba env create -f tephritid_synteny_env.yml
+#
+# NGenomeSyn is not distributed as a conda package. After creating and
+# activating this environment, install it separately:
+#   git clone https://github.com/hewm2008/NGenomeSyn.git
+#   chmod +x NGenomeSyn/bin/NGenomeSyn
+#   export PATH=/path/to/NGenomeSyn/bin:$PATH
+name: tephritid_synteny_env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - minimap2
+  - samtools
+  - ncbi-datasets-cli
+  - wget
+  - python=3.11

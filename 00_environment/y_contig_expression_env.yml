@@ -1,0 +1,22 @@
+# Environment for 05_y_contig_expression.
+#
+# Create with:
+#   mamba env create -p /path/to/your/envs/y_contig_expression_env -f y_contig_expression_env.yml
+name: y_contig_expression_env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - gmap
+  - genmap
+  - samtools
+  - bedtools
+  - ucsc-bedgraphtobigwig
+  - ucsc-bigwigsummary
+  - perl
+  - perl-statistics-descriptive
+  - sra-tools
+  - git
+  - r-base
+  - r-ggplot2

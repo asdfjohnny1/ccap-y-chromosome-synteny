@@ -1,0 +1,6 @@
+Warning message:
+In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
+  for 'C. capitata Deschepper 2024 — chromosome-mapped genes from literature review' in 'mbcsToSbcs': - substituted for — (U+2014)
+Traceback (most recent call last):
+  File "<stdin>", line 119, in <module>
+NameError: name 'MARKER_OUT_DIR' is not defined

@@ -1,0 +1,4 @@
+genome	complete_single_pct	complete_duplicated_pct	fragmented_pct	missing_pct	n_total
+Ccap_2.1	99.1	0.2	0.3	0.4	3285
+EGII_3.2.1	97.0	1.2	0.4	1.4	3285
+Deschepper_2024	75.3	24.1	0.2	0.4	3285

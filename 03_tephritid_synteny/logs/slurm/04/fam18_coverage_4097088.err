@@ -1,0 +1,39 @@
+Warning message:
+The `label.size` argument of `geom_label()` is deprecated as of ggplot2 3.5.0.
+ℹ Please use the `linewidth` argument instead. 
+Warning message:
+Removed 2 rows containing missing values or values outside the scale range
+(`geom_col()`). 
+Warning message:
+Removed 2 rows containing missing values or values outside the scale range
+(`geom_col()`). 
+Warning message:
+In max(., na.rm = TRUE) : no non-missing arguments to max; returning -Inf
+Error in `combine_vars()`:
+! Faceting variables must have at least one value.
+Backtrace:
+     ▆
+  1. └─ggplot2::ggsave(...)
+  2.   └─base::lapply(plot, grid.draw)
+  3.     ├─grid (local) FUN(X[[i]], ...)
+  4.     └─ggplot2 (local) `grid.draw.ggplot2::ggplot`(X[[i]], ...)
+  5.       ├─base::print(x)
+  6.       └─patchwork:::print.patchwork(x)
+  7.         └─patchwork:::build_patchwork(plot, plot$layout$guides %||% "auto")
+  8.           └─base::lapply(x$plots, plot_table, guides = guides)
+  9.             ├─patchwork (local) FUN(X[[i]], ...)
+ 10.             └─patchwork:::plot_table.ggplot(X[[i]], ...)
+ 11.               └─ggplot2::ggplotGrob(x)
+ 12.                 ├─ggplot2::ggplot_gtable(ggplot_build(x))
+ 13.                 │ └─ggplot2:::attach_plot_env(data@plot@plot_env)
+ 14.                 │   └─base::options(ggplot2_plot_env = env)
+ 15.                 ├─ggplot2::ggplot_build(x)
+ 16.                 └─ggplot2 (local) `ggplot_build.ggplot2::ggplot`(x)
+ 17.                   └─layout$setup(data, plot@data, plot@plot_env)
+ 18.                     └─ggplot2 (local) setup(..., self = self)
+ 19.                       └─self$facet$compute_layout(data, self$facet_params)
+ 20.                         └─ggplot2 (local) compute_layout(..., self = self)
+ 21.                           └─ggplot2::combine_vars(data, params$plot_env, vars, drop = params$drop)
+ 22.                             └─cli::cli_abort("Faceting variables must have at least one value.")
+ 23.                               └─rlang::abort(...)
+Execution halted

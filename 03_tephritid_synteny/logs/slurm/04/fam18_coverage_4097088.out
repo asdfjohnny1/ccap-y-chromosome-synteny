@@ -1,0 +1,49 @@
+[Wed  9 Sep 15:59:04 BST 2026] Step 1: Indexing EGII-3.2.1...
+[OK] BWA index exists
+
+[Wed  9 Sep 15:59:04 BST 2026] Step 2: Downloading FAM18 WGS reads...
+  [OK] SRR6781173 already exists
+  [OK] SRR6781174 already exists
+
+[Wed  9 Sep 15:59:04 BST 2026] Step 3: Aligning to EGII-3.2.1...
+  [OK] SRR6781173 BAM exists
+  [OK] SRR6781174 BAM exists
+
+[Wed  9 Sep 15:59:04 BST 2026] Step 4: Computing per-scaffold coverage...
+  [OK] SRR6781173 coverage exists
+  [OK] SRR6781174 coverage exists
+
+[Wed  9 Sep 15:59:04 BST 2026] Step 5: R analysis...
+[INFO] Female scaffolds with coverage: 68 
+[INFO] Male scaffolds with coverage: 69 
+[INFO] Genome-wide median coverage — male: 112.3   female: 106.9 
+[INFO] CAJHJT scaffolds with M:F coverage: 69 
+[INFO] High-coverage (repeat-inflated) scaffolds excluded from plots: 14 
+[INFO] CAJHJT scaffolds with M:F coverage: 69 
+[INFO] Scaffolds with known Y sequence hits: 1 
+
+--- Coverage summary by scaffold type (normalised) ---
+# A tibble: 4 × 5
+  scaffold_type                    n mean_male_norm mean_female_norm median_mf
+  <chr>                        <int>          <dbl>            <dbl>     <dbl>
+1 Autosomal                       27          0.963            0.974     1.00 
+2 Unplaced (moderate evidence)    14          1.21             1.26      0.985
+3 Unplaced (strong Y evidence)    11          0.352            0.35      0.925
+4 Unplaced (weak evidence)         1          1                1         0.99 
+
+--- Y-candidate scaffold (CAJHJT010000009.1) ---
+# A tibble: 1 × 8
+  scaffold    male_cov female_cov male_cov_norm female_cov_norm mf_ratio log2_mf
+  <chr>          <dbl>      <dbl>         <dbl>           <dbl>    <dbl>   <dbl>
+1 CAJHJT0100…    2045.      1970.          18.2            18.4    0.988 -0.0168
+# ℹ 1 more variable: high_coverage <lgl>
+
+--- Unplaced in all 6 species (excluding high-coverage) ---
+# A tibble: 0 × 5
+# ℹ 5 variables: scaffold <chr>, male_cov_norm <dbl>, female_cov_norm <dbl>,
+#   mf_ratio <dbl>, n_unplaced <dbl>
+
+  Below median (both sexes) Above median: male ≈ female 
+                          0                           0 
+Above median: female > male Above median: male > female 
+                          5                          13 

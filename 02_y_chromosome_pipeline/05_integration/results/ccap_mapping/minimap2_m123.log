@@ -1,0 +1,10 @@
+[M::mm_idx_gen::9.967*1.43] collected minimizers
+[M::mm_idx_gen::11.647*2.33] sorted minimizers
+[M::main::11.647*2.33] loaded/built the index for 71 target sequence(s)
+[M::mm_mapopt_update::13.106*2.18] mid_occ = 324
+[M::mm_idx_stat] kmer size: 15; skip: 5; is_hpc: 0; #seq: 71
+[M::mm_idx_stat::14.738*2.05] distinct minimizers: 67756078 (67.16% are singletons); average occurrences: 2.369; average spacing: 2.936; total length: 471266829
+[M::worker_pipeline::53.466*6.25] mapped 31952 sequences
+[M::main] Version: 2.29-r1283
+[M::main] CMD: /usr/local/bin/minimap2 -a -x splice -t 8 --secondary=no /gpfs/home/jah14xyu/Postdoc/projects/01_pseudo_chromosomes/RagTag/target_genome/medfly_long.fa /gpfs/home/jah14xyu/Postdoc/projects/02_y_chromosome_pipeline/05_integration/results/ccap_mapping/all_m123_transcripts.fasta
+[M::main] Real time: 53.682 sec; CPU: 334.470 sec; Peak RSS: 9.134 GB

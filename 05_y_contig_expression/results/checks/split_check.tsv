@@ -1,0 +1,15 @@
+min_n_run	check	value
+100	contigs	1425
+100	contigs_at_least_3000bp	1418
+100	bp_in_contigs_at_least_3000bp	471121210
+100	primer_pairs_in_named_contig	14/14
+100	pcr_contigs_recovered	8/8
+100	normaliser_contig_present	yes
+100	moy_contig	CAJHJT010000023.1.48
+101	contigs	71
+101	contigs_at_least_3000bp	64
+101	bp_in_contigs_at_least_3000bp	471257110
+101	primer_pairs_in_named_contig	1/14
+101	pcr_contigs_recovered	1/8
+101	normaliser_contig_present	no
+101	moy_contig	CAJHJT010000023.1.0

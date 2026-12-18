@@ -1,0 +1,44 @@
+[OK] D. melanogaster GFF3:    /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Dmelanogaster_GCF_000001215.4/ncbi_dataset/data/GCF_000001215.4/genomic.gff
+[OK] D. melanogaster protein: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Dmelanogaster_GCF_000001215.4/ncbi_dataset/data/GCF_000001215.4/protein.faa
+[Wed  9 Sep 16:02:58 BST 2026] Building D. melanogaster Muller-element table...
+[OK] Deschepper_2024 BLAST database already exists — skipping
+[OK] Deschepper_2024 tblastn output already exists — skipping
+[OK] EGII_3.2.1 BLAST database already exists — skipping
+[OK] EGII_3.2.1 tblastn output already exists — skipping
+
+[Wed  9 Sep 16:02:59 BST 2026] Muller element assignment + plot (Deschepper_2024)...
+[INFO] Loading D. melanogaster Muller-element table...
+[INFO] 0 D. melanogaster proteins with a known Muller element
+[INFO] Loading tblastn hits...
+[INFO] 6808 raw tblastn hit rows
+[INFO] 0 D. melanogaster proteins with a best hit and a known Muller element
+
+--- Muller element calls (Deschepper_2024) ---
+[1] chr_label      called_element obs_exp_ratio  fisher_p      
+<0 rows> (or 0-length row.names)
+
+[OK] Plot saved: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/muller_elements/plots/muller_element_histogram_Deschepper_2024.png 
+
+[Wed  9 Sep 16:03:01 BST 2026] Muller element assignment + plot (EGII_3.2.1)...
+[INFO] Loading D. melanogaster Muller-element table...
+[INFO] 0 D. melanogaster proteins with a known Muller element
+[INFO] Loading tblastn hits...
+[INFO] 222640 raw tblastn hit rows
+[INFO] 0 D. melanogaster proteins with a best hit and a known Muller element
+
+--- Muller element calls (EGII_3.2.1) ---
+[1] chr_label      called_element obs_exp_ratio  fisher_p      
+<0 rows> (or 0-length row.names)
+
+[OK] Plot saved: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/muller_elements/plots/muller_element_histogram_EGII_3.2.1.png 
+
+[Wed  9 Sep 16:03:04 BST 2026] Combining both genomes' histograms...
+[OK] Combined plot saved: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/muller_elements/plots/muller_element_histogram_combined.png 
+
+===========================================
+ DONE
+  Element calls:    /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/muller_elements/muller_element_calls_<genome>.tsv
+  Full hit tables:  /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/muller_elements/muller_element_hits_by_chromosome_<genome>.tsv
+  Per-genome plots: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/muller_elements/plots/muller_element_histogram_<genome>.png
+  Combined plot:    /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/muller_elements/plots/muller_element_histogram_combined.png
+===========================================

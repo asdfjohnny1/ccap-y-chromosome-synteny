@@ -1,0 +1,10 @@
+[M::mm_idx_gen::6.551*1.37] collected minimizers
+[M::mm_idx_gen::7.070*1.82] sorted minimizers
+[M::main::7.070*1.82] loaded/built the index for 71 target sequence(s)
+[M::mm_mapopt_update::7.550*1.76] mid_occ = 126
+[M::mm_idx_stat] kmer size: 19; skip: 19; is_hpc: 0; #seq: 71
+[M::mm_idx_stat::7.918*1.73] distinct minimizers: 35015539 (92.51% are singletons); average occurrences: 1.355; average spacing: 9.931; total length: 471266829
+[M::worker_pipeline::8.149*1.80] mapped 78568 sequences
+[M::main] Version: 2.29-r1283
+[M::main] CMD: /usr/local/bin/minimap2 -a -x asm5 -t 8 --secondary=no /gpfs/home/jah14xyu/Postdoc/projects/01_pseudo_chromosomes/RagTag/target_genome/medfly_long.fa /gpfs/home/jah14xyu/Postdoc/projects/02_y_chromosome_pipeline/04_kmer_subtraction/40_method4_kmers/assembly/ymer_contigs-3.fa
+[M::main] Real time: 8.201 sec; CPU: 14.715 sec; Peak RSS: 2.447 GB

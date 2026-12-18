@@ -1,0 +1,26 @@
+# BUSCO version is: 5.7.1 
+# The lineage dataset is: diptera_odb10 (Creation date: 2024-01-08, number of genomes: 56, number of BUSCOs: 3285)
+# Summarized benchmarking in BUSCO notation for file /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Ccapitata_Deschepper2024/Ccapitata_DDBJ_100Ngaps.fa
+# BUSCO was run in mode: euk_genome_min
+# Gene predictor used: miniprot
+
+	***** Results: *****
+
+	C:99.4%[S:75.3%,D:24.1%],F:0.2%,M:0.4%,n:3285,E:1.8%	   
+	3265	Complete BUSCOs (C)	(of which 59 contain internal stop codons)		   
+	2474	Complete and single-copy BUSCOs (S)	   
+	791	Complete and duplicated BUSCOs (D)	   
+	7	Fragmented BUSCOs (F)			   
+	13	Missing BUSCOs (M)			   
+	3285	Total BUSCO groups searched		   
+
+Assembly Statistics:
+
+
+Dependencies and versions:
+	hmmsearch: 3.4
+	bbtools: None
+	miniprot_index: 0.18-r281
+	miniprot_align: 0.18-r281
+	python: sys.version_info(major=3, minor=11, micro=16, releaselevel='final', serial=0)
+	busco: 5.7.1

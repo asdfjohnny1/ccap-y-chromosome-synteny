@@ -1,0 +1,27 @@
+# RagTag scaffolding environment.
+#
+# Create with:
+#   mamba env create -f ragtag_env.yml
+name: ragtag_env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - ragtag
+  - minimap2
+  - samtools
+  - ncbi-datasets-cli
+  - wget
+  - curl
+  - unzip
+  - zip
+  - pigz
+  - seqkit
+  - gawk
+  - coreutils
+  - pandas
+  - seaborn
+  - matplotlib
+  - scikit-learn
+  - scipy
+  - networkx

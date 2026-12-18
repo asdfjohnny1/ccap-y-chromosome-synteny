@@ -1,0 +1,24 @@
+[INFO] 452 seqids map to a Muller-element arm (X/2L/2R/3L/3R/4)
+[OK] 0 protein rows written to /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/muller_elements/dmel_gene_muller_element.tsv
+Warning message:
+No shared levels found between `names(values)` of the manual scale and the
+data's fill values. 
+Warning message:
+No shared levels found between `names(values)` of the manual scale and the
+data's fill values. 
+Warning message:
+No shared levels found between `names(values)` of the manual scale and the
+data's fill values. 
+Warning message:
+No shared levels found between `names(values)` of the manual scale and the
+data's fill values. 
+Warning messages:
+1: No shared levels found between `names(values)` of the manual scale and the
+data's fill values. 
+2: No shared levels found between `names(values)` of the manual scale and the
+data's fill values. 
+Warning messages:
+1: No shared levels found between `names(values)` of the manual scale and the
+data's fill values. 
+2: No shared levels found between `names(values)` of the manual scale and the
+data's fill values. 

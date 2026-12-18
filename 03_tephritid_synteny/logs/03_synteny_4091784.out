@@ -1,0 +1,238 @@
+[Tue  8 Sep 18:19:45 BST 2026] Step 1: Validating input files...
+  [OK] Ccap_2.1: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Ccapitata_GCF_000347755.3_Ccap2.1/ncbi_dataset/data/GCF_000347755.3/GCF_000347755.3_Ccap_2.1_genomic.fna
+  [OK] Ccap_EGII: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Ccapitata_GCA_905071925.1_EGII3.2.1/ncbi_dataset/data/GCA_905071925.1/GCA_905071925.1_EGII-3.2.1_genomic.fna
+  [OK] Ccap_Desc: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Ccapitata_Deschepper2024/Ccapitata_DDBJ_100Ngaps.fa
+  [OK] Bdorsalis_T2T: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Bdorsalis_T2T_GWHFHGK_2025/GWHFHGK00000000.fasta
+  [OK] Bdorsalis: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Bdorsalis_GCF_023373825.1/ncbi_dataset/data/GCF_023373825.1/GCF_023373825.1_ASM2337382v1_genomic.fna
+  [OK] Boleae: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Boleae_GCF_042242935.1/ncbi_dataset/data/GCF_042242935.1/GCF_042242935.1_idBacOlea1_genomic.fna
+  [OK] Cquilicii: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Cquilicii_Deschepper2024/Cquilicii_DDBJ_100Ngaps.fa
+  [OK] Zcucurbitae_NCBI: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Zcucurbitae_GCF_028554725.1/ncbi_dataset/data/GCF_028554725.1/GCF_028554725.1_idZeuCucr1.2_genomic.fna
+  [OK] Zcucurbitae_Desc: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Zcucurbitae_Deschepper2024/Zcucurbitae_DDBJ_100Ngaps.fa
+  [OK] Bzonata: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Bzonata_GCA_043005645.1/ncbi_dataset/data/GCA_043005645.1/GCA_043005645.1_Bz_01_genomic.fna
+  [OK] Blatifrons: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Blatifrons_GCF_001853355.1/ncbi_dataset/data/GCF_001853355.1/GCF_001853355.1_ASM185335v1_genomic.fna
+  [OK] Bcucurbitae: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Bcucurbitae_GCF_000806345.2/ncbi_dataset/data/GCF_000806345.2/GCF_000806345.2_ASM80634v2_genomic.fna
+  [OK] Aludens: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Aludens_GCF_028408465.1/ncbi_dataset/data/GCF_028408465.1/GCF_028408465.1_idAnaLude1.1_genomic.fna
+  [OK] Aobliqua: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Aobliqua_GCF_027943255.1/ncbi_dataset/data/GCF_027943255.1/GCF_027943255.1_idAnaObli1_1.0_genomic.fna
+[INFO] 14 valid assemblies
+
+[Tue  8 Sep 18:19:45 BST 2026] Step 2: Filtering to major scaffolds (>= 1000000 bp)...
+  Ccap_2.1: filtered FASTA already exists
+  Ccap_EGII: filtered FASTA already exists
+  Ccap_Desc: filtered FASTA already exists
+  Bdorsalis_T2T: filtered FASTA already exists
+  Bdorsalis: filtered FASTA already exists
+  Boleae: filtered FASTA already exists
+  Cquilicii: filtered FASTA already exists
+  Zcucurbitae_NCBI: filtered FASTA already exists
+  Zcucurbitae_Desc: filtered FASTA already exists
+  Bzonata: filtered FASTA already exists
+  Blatifrons: filtered FASTA already exists
+  Bcucurbitae: filtered FASTA already exists
+  Aludens: filtered FASTA already exists
+  Aobliqua: filtered FASTA already exists
+
+[Tue  8 Sep 18:19:45 BST 2026] Step 3: Pairwise minimap2 alignments...
+  Ccap_2.1 vs Ccap_EGII...
+    Already exists: 69508 alignments
+  Ccap_EGII vs Ccap_Desc...
+    Already exists: 0 alignments
+  Ccap_Desc vs Bdorsalis_T2T...
+    Already exists: 0 alignments
+  Bdorsalis_T2T vs Bdorsalis...
+    Already exists: 0 alignments
+  Bdorsalis vs Boleae...
+    Already exists: 75380 alignments
+  Boleae vs Cquilicii...
+    Already exists: 124467 alignments
+  Cquilicii vs Zcucurbitae_NCBI...
+    Already exists: 71829 alignments
+  Zcucurbitae_NCBI vs Zcucurbitae_Desc...
+    Already exists: 3181 alignments
+  Zcucurbitae_Desc vs Bzonata...
+    Already exists: 99553 alignments
+  Bzonata vs Blatifrons...
+    Already exists: 5148 alignments
+  Blatifrons vs Bcucurbitae...
+    Already exists: 25036 alignments
+  Bcucurbitae vs Aludens...
+    Already exists: 46964 alignments
+  Aludens vs Aobliqua...
+    Already exists: 0 alignments
+
+[Tue  8 Sep 18:19:46 BST 2026] Step 4: Building NGenomeSyn input files...
+  Ccap_2.1.len: 126 chromosomes
+  Ccap_EGII.len: 6 chromosomes
+  Ccap_Desc.len: 18 chromosomes
+  Bdorsalis_T2T.len: 8 chromosomes
+  Bdorsalis.len: 6 chromosomes
+  Boleae.len: 8 chromosomes
+  Cquilicii.len: 28 chromosomes
+  Zcucurbitae_NCBI.len: 7 chromosomes
+  Zcucurbitae_Desc.len: 14 chromosomes
+  Bzonata.len: 9 chromosomes
+  Blatifrons.len: 121 chromosomes
+  Bcucurbitae.len: 90 chromosomes
+  Aludens.len: 8 chromosomes
+  Aobliqua.len: 12 chromosomes
+  Ccap_2.1_vs_Ccap_EGII.link: 421 links
+  Ccap_EGII_vs_Ccap_Desc.link: 0 links
+  Ccap_Desc_vs_Bdorsalis_T2T.link: 0 links
+  Bdorsalis_T2T_vs_Bdorsalis.link: 0 links
+  Bdorsalis_vs_Boleae.link: 673 links
+  Boleae_vs_Cquilicii.link: 1217 links
+  Cquilicii_vs_Zcucurbitae_NCBI.link: 77 links
+  Zcucurbitae_NCBI_vs_Zcucurbitae_Desc.link: 64 links
+  Zcucurbitae_Desc_vs_Bzonata.link: 643 links
+  Bzonata_vs_Blatifrons.link: 159 links
+  Blatifrons_vs_Bcucurbitae.link: 233 links
+  Bcucurbitae_vs_Aludens.link: 2 links
+  Aludens_vs_Aobliqua.link: 0 links
+
+[Tue  8 Sep 18:19:48 BST 2026] Step 5: Building NGenomeSyn configuration file...
+  Config file: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/ngenomesyn.conf
+  Contents:
+SetParaFor = global
+GenomeInfoFile1=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Ccap_2.1.len
+GenomeInfoFile2=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Ccap_EGII.len
+GenomeInfoFile3=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Ccap_Desc.len
+GenomeInfoFile4=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Bdorsalis_T2T.len
+GenomeInfoFile5=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Bdorsalis.len
+GenomeInfoFile6=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Boleae.len
+GenomeInfoFile7=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Cquilicii.len
+GenomeInfoFile8=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Zcucurbitae_NCBI.len
+GenomeInfoFile9=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Zcucurbitae_Desc.len
+GenomeInfoFile10=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Bzonata.len
+GenomeInfoFile11=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Blatifrons.len
+GenomeInfoFile12=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Bcucurbitae.len
+GenomeInfoFile13=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Aludens.len
+GenomeInfoFile14=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Aobliqua.len
+LinkFileRef1VsRef2=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Ccap_2.1_vs_Ccap_EGII.link
+LinkFileRef2VsRef3=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Ccap_EGII_vs_Ccap_Desc.link
+LinkFileRef3VsRef4=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Ccap_Desc_vs_Bdorsalis_T2T.link
+LinkFileRef4VsRef5=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Bdorsalis_T2T_vs_Bdorsalis.link
+LinkFileRef5VsRef6=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Bdorsalis_vs_Boleae.link
+LinkFileRef6VsRef7=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Boleae_vs_Cquilicii.link
+LinkFileRef7VsRef8=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Cquilicii_vs_Zcucurbitae_NCBI.link
+LinkFileRef8VsRef9=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Zcucurbitae_NCBI_vs_Zcucurbitae_Desc.link
+LinkFileRef9VsRef10=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Zcucurbitae_Desc_vs_Bzonata.link
+LinkFileRef10VsRef11=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Bzonata_vs_Blatifrons.link
+LinkFileRef11VsRef12=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Blatifrons_vs_Bcucurbitae.link
+LinkFileRef12VsRef13=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Bcucurbitae_vs_Aludens.link
+LinkFileRef13VsRef14=/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Aludens_vs_Aobliqua.link
+SetParaFor = Genome1
+ChrNameShow=0
+GenomeName=Ccap_2.1
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome2
+ChrNameShow=0
+GenomeName=Ccap_EGII
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome3
+ChrNameShow=0
+GenomeName=Ccap_Desc
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome4
+ChrNameShow=0
+GenomeName=Bdorsalis_T2T
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome5
+ChrNameShow=0
+GenomeName=Bdorsalis
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome6
+ChrNameShow=0
+GenomeName=Boleae
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome7
+ChrNameShow=0
+GenomeName=Cquilicii
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome8
+ChrNameShow=0
+GenomeName=Zcucurbitae_NCBI
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome9
+ChrNameShow=0
+GenomeName=Zcucurbitae_Desc
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome10
+ChrNameShow=0
+GenomeName=Bzonata
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome11
+ChrNameShow=0
+GenomeName=Blatifrons
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome12
+ChrNameShow=0
+GenomeName=Bcucurbitae
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome13
+ChrNameShow=0
+GenomeName=Aludens
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Genome14
+ChrNameShow=0
+GenomeName=Aobliqua
+GenomeNameColor=black
+ChrWidth=15
+ChrSpacing=5
+SetParaFor = Link1
+fill-opacity=0.5
+SetParaFor = Link2
+fill-opacity=0.5
+SetParaFor = Link3
+fill-opacity=0.5
+SetParaFor = Link4
+fill-opacity=0.5
+SetParaFor = Link5
+fill-opacity=0.5
+SetParaFor = Link6
+fill-opacity=0.5
+SetParaFor = Link7
+fill-opacity=0.5
+SetParaFor = Link8
+fill-opacity=0.5
+SetParaFor = Link9
+fill-opacity=0.5
+SetParaFor = Link10
+fill-opacity=0.5
+SetParaFor = Link11
+fill-opacity=0.5
+SetParaFor = Link12
+fill-opacity=0.5
+SetParaFor = Link13
+fill-opacity=0.5
+
+[Tue  8 Sep 18:19:48 BST 2026] Step 6: Generating ribbon plot with NGenomeSyn...
+Warining: SVG module in Perl is missing, trying to loading the built-in [SVG.pm]...
+Use of uninitialized value $_ in scalar chomp at /gpfs/home/jah14xyu/Postdoc/Applications/NGenomeSyn/bin/NGenomeSyn line 1592.
+Use of uninitialized value $_ in split at /gpfs/home/jah14xyu/Postdoc/Applications/NGenomeSyn/bin/NGenomeSyn line 1592.
+Loading SVG module done
+Error:	InPut Genome Link 2-3 Info /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/synteny/ngenomesyn/Ccap_EGII_vs_Ccap_Desc.link file  Format wrong,pleas check it

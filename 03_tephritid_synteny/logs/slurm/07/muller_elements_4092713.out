@@ -1,0 +1,29 @@
+[OK] D. melanogaster GFF3:    /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Dmelanogaster_GCF_000001215.4/ncbi_dataset/data/GCF_000001215.4/genomic.gff
+[OK] D. melanogaster protein: /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Dmelanogaster_GCF_000001215.4/ncbi_dataset/data/GCF_000001215.4/protein.faa
+[Wed  9 Sep 10:17:02 BST 2026] Building D. melanogaster Muller-element table...
+[Wed  9 Sep 10:17:03 BST 2026] Building BLAST database from Deschepper_2024...
+
+
+Building a new DB, current time: 09/09/2026 10:17:03
+New DB name:   /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/muller_elements/blastdb/Deschepper_2024
+New DB title:  /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Ccapitata_Deschepper2024/Ccapitata_DDBJ_100Ngaps.fa
+Sequence type: Nucleotide
+Keep MBits: T
+Maximum file size: 3000000000B
+Adding sequences from FASTA; added 214 sequences in 5.02365 seconds.
+
+
+[OK] Deschepper_2024 tblastn output already exists — skipping
+[Wed  9 Sep 10:17:09 BST 2026] Building BLAST database from EGII_3.2.1...
+
+
+Building a new DB, current time: 09/09/2026 10:17:09
+New DB name:   /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/muller_elements/blastdb/EGII_3.2.1
+New DB title:  /gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/genomes/Ccapitata_GCA_905071925.1_EGII3.2.1/ncbi_dataset/data/GCA_905071925.1/GCA_905071925.1_EGII-3.2.1_genomic.fna
+Sequence type: Nucleotide
+Keep MBits: T
+Maximum file size: 3000000000B
+Adding sequences from FASTA; added 71 sequences in 3.85269 seconds.
+
+
+[Wed  9 Sep 10:17:13 BST 2026] Running tblastn (D. melanogaster proteins vs EGII_3.2.1)...

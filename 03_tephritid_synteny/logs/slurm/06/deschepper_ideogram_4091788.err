@@ -1,0 +1,21 @@
+Error:
+! 
+  '/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/02_scripts/06_deschepper_ideogram/deschepper_mapping/genomic_loci_support.tsv'
+  does not exist.
+Backtrace:
+     ▆
+  1. ├─... %>% select(transcript_id, tier)
+  2. ├─dplyr::select(., transcript_id, tier)
+  3. ├─dplyr::distinct(., transcript_id, .keep_all = TRUE)
+  4. ├─dplyr::filter(., transcript_id != "")
+  5. ├─tidyr::unnest(., transcript_id)
+  6. ├─dplyr::mutate(...)
+  7. ├─dplyr::filter(...)
+  8. ├─readr::read_tsv(...)
+  9. │ └─vroom::vroom(...)
+ 10. │   └─vroom:::vroom_(...)
+ 11. └─vroom (local) `<fn>`("/gpfs/home/jah14xyu/Postdoc/projects/03_tephritid_synteny/02_scripts/06_deschepper_ideogram/deschepper_mapping/genomic_loci_support.tsv")
+ 12.   └─vroom:::check_path(path)
+ 13.     └─cli::cli_abort(msg, call = call)
+ 14.       └─rlang::abort(...)
+Execution halted

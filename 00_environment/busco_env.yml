@@ -1,0 +1,14 @@
+# BUSCO completeness environment.
+#
+# Create with:
+#   mamba env create -f busco_env.yml
+name: busco_env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - busco=5.7.1
+  - python=3.11
+  # BUSCO 5.7.1 cannot write its JSON summary with pandas 3 / numpy 2 (float32 values).
+  - pandas<3
+  - numpy<2

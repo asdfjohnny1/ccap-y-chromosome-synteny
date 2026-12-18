@@ -1,0 +1,22 @@
+{
+  "version": "1.2",
+  "dbname": "ccap_proteins",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "/gpfs/home/jah14xyu/Postdoc/projects/02_y_chromosome_pipeline/05_integration/results/ccap_mapping/ccap_proteins.faa",
+  "number-of-letters": 17430814,
+  "number-of-sequences": 22949,
+  "last-updated": "2026-09-03T13:58:00",
+  "number-of-volumes": 1,
+  "bytes-total": 21217022,
+  "bytes-to-cache": 17637556,
+  "files": [
+    "ccap_proteins.pdb",
+    "ccap_proteins.phr",
+    "ccap_proteins.pin",
+    "ccap_proteins.pot",
+    "ccap_proteins.psq",
+    "ccap_proteins.ptf",
+    "ccap_proteins.pto"
+  ]
+}

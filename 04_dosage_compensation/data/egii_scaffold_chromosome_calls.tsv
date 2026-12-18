@@ -1,0 +1,57 @@
+egii_scaffold	deschepper_scaffold_call	ragtag_aligned_bp	chr_label	confidence	note
+CAJHJT010000001.1	ScaffoldCc_2	101214917	Chr1_X	high	direct marker evidence: CtxA2, CtxC1, CtxC2_CtxD, ctxA_orig (mapq 60)
+CAJHJT010000002.1	CAJHJT010000002.1_RagTag	184615	propagated:CAJHJT010000002.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000002.1_RagTag only, 184,615 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000003.1	ScaffoldCc_6	169904	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 169,904 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000004.1	ScaffoldCc_1	155955	propagated:ScaffoldCc_1	weak-fragment	RagTag alignment to ScaffoldCc_1 only, 155,955 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000005.1	ScaffoldCc_7	129400	propagated:ScaffoldCc_7	weak-fragment	RagTag alignment to ScaffoldCc_7 only, 129,400 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000006.1	CAJHJT010000006.1_RagTag	115202	propagated:CAJHJT010000006.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000006.1_RagTag only, 115,202 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000007.1	ScaffoldCc_181	113576	propagated:ScaffoldCc_181	weak-fragment	RagTag alignment to ScaffoldCc_181 only, 113,576 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000008.1	ScaffoldCc_6	113126	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 113,126 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000009.1	CAJHJT010000009.1_RagTag	111907	propagated:CAJHJT010000009.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000009.1_RagTag only, 111,907 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000010.1	ScaffoldCc_5	111359	propagated:ScaffoldCc_5	weak-fragment	RagTag alignment to ScaffoldCc_5 only, 111,359 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000011.1	ScaffoldCc_6	95272	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 95,272 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000012.1	ScaffoldCc_1	80943084	Chr3	high	direct marker evidence: Hsp70 (mapq 60)
+CAJHJT010000013.1	CAJHJT010000013.1_RagTag	90950	propagated:CAJHJT010000013.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000013.1_RagTag only, 90,950 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000014.1	CAJHJT010000014.1_RagTag	88884	propagated:CAJHJT010000014.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000014.1_RagTag only, 88,884 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000015.1	CAJHJT010000015.1_RagTag	88252	propagated:CAJHJT010000015.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000015.1_RagTag only, 88,252 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000016.1	ScaffoldCc_2	83030	propagated:ScaffoldCc_2	weak-fragment	RagTag alignment to ScaffoldCc_2 only, 83,030 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000017.1	CAJHJT010000017.1_RagTag	80352	propagated:CAJHJT010000017.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000017.1_RagTag only, 80,352 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000018.1	ScaffoldCc_6	78503	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 78,503 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000019.1	CAJHJT010000019.1_RagTag	70935	propagated:CAJHJT010000019.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000019.1_RagTag only, 70,935 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000020.1	ScaffoldCc_3	70664	propagated:ScaffoldCc_3	weak-fragment	RagTag alignment to ScaffoldCc_3 only, 70,664 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000021.1	ScaffoldCc_4	68203	propagated:ScaffoldCc_4	weak-fragment	RagTag alignment to ScaffoldCc_4 only, 68,203 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000022.1	ScaffoldCc_6	67350	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 67,350 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000023.1	ScaffoldCc_5	77384262	ChrY	high	direct marker evidence: MoY (mapq 60)
+CAJHJT010000024.1	ScaffoldCc_1	66720	propagated:ScaffoldCc_1	weak-fragment	RagTag alignment to ScaffoldCc_1 only, 66,720 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000025.1	ScaffoldCc_6	66363	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 66,363 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000026.1	ScaffoldCc_1	61655	propagated:ScaffoldCc_1	weak-fragment	RagTag alignment to ScaffoldCc_1 only, 61,655 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000027.1	CAJHJT010000027.1_RagTag	61071	propagated:CAJHJT010000027.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000027.1_RagTag only, 61,071 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000028.1	ScaffoldCc_3	58448	propagated:ScaffoldCc_3	weak-fragment	RagTag alignment to ScaffoldCc_3 only, 58,448 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000029.1	ScaffoldCc_3	58315	propagated:ScaffoldCc_3	weak-fragment	RagTag alignment to ScaffoldCc_3 only, 58,315 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000030.1	ScaffoldCc_6	56353	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 56,353 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000031.1	ScaffoldCc_6	55399	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 55,399 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000032.1	ScaffoldCc_5	54802	propagated:ScaffoldCc_5	weak-fragment	RagTag alignment to ScaffoldCc_5 only, 54,802 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000033.1	CAJHJT010000033.1_RagTag	53958	propagated:CAJHJT010000033.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000033.1_RagTag only, 53,958 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000034.1	ScaffoldCc_3	72759163	Chr6	high	direct marker evidence: Cctra, S15, S18, S19, Sod1 (mapq 60)
+CAJHJT010000035.1	ScaffoldCc_6	51494	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 51,494 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000036.1	ScaffoldCc_6	50404	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 50,404 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000037.1	CAJHJT010000037.1_RagTag	47292	propagated:CAJHJT010000037.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000037.1_RagTag only, 47,292 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000038.1	ScaffoldCc_6	47137	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 47,137 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000039.1	CAJHJT010000039.1_RagTag	45761	propagated:CAJHJT010000039.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000039.1_RagTag only, 45,761 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000040.1	ScaffoldCc_6	45141	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 45,141 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000041.1	CAJHJT010000041.1_RagTag	39838	propagated:CAJHJT010000041.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000041.1_RagTag only, 39,838 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000042.1	ScaffoldCc_6	37257	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 37,257 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000043.1	ScaffoldCc_1	37130	propagated:ScaffoldCc_1	weak-fragment	RagTag alignment to ScaffoldCc_1 only, 37,130 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000044.1	ScaffoldCc_13	36592	propagated:ScaffoldCc_13	weak-fragment	RagTag alignment to ScaffoldCc_13 only, 36,592 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000045.1	ScaffoldCc_4	70223562	Chr5	high	direct marker evidence: Ccdor, Ccs36, Pgd, Sxl, Zw, peroxiredoxin1, pis, rb, sbr, slipper, tsl_LysRS, tsl_cand_LOC101450909, tsl_cand_LOC101451089, tsl_cand_LOC101455536, tsl_cand_LOC101457538, tsl_cand_LOC101458006, tsl_cand_LOC101458763, tsl_cand_LOC101461787, tsl_cand_LOC101463496, wds, white, wp (mapq 60)
+CAJHJT010000046.1	CAJHJT010000046.1_RagTag	35138	propagated:CAJHJT010000046.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000046.1_RagTag only, 35,138 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000047.1	ScaffoldCc_3	34362	propagated:ScaffoldCc_3	weak-fragment	RagTag alignment to ScaffoldCc_3 only, 34,362 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000048.1	ScaffoldCc_9	32307	propagated:ScaffoldCc_9	weak-fragment	RagTag alignment to ScaffoldCc_9 only, 32,307 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000049.1	ScaffoldCc_3	22513	propagated:ScaffoldCc_3	weak-fragment	RagTag alignment to ScaffoldCc_3 only, 22,513 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000050.1	ScaffoldCc_3	17803	propagated:ScaffoldCc_3	weak-fragment	RagTag alignment to ScaffoldCc_3 only, 17,803 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000051.1	CAJHJT010000051.1_RagTag	14741	propagated:CAJHJT010000051.1_RagTag	weak-fragment	RagTag alignment to CAJHJT010000051.1_RagTag only, 14,741 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000052.1	ScaffoldCc_3	11404	propagated:ScaffoldCc_3	weak-fragment	RagTag alignment to ScaffoldCc_3 only, 11,404 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000056.1	ScaffoldCc_6	64330672	Chr4	high	direct marker evidence: Sod2 (mapq 60)
+CAJHJT010000067.1	ScaffoldCc_2	595865	propagated:ScaffoldCc_2	weak-fragment	RagTag alignment to ScaffoldCc_2 only, 595,865 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000070.1	ScaffoldCc_1	256675	propagated:ScaffoldCc_1	weak-fragment	RagTag alignment to ScaffoldCc_1 only, 256,675 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
+CAJHJT010000071.1	ScaffoldCc_6	216803	propagated:ScaffoldCc_6	weak-fragment	RagTag alignment to ScaffoldCc_6 only, 216,803 bp aligned -- weak-fragment evidence, no direct marker gene on this scaffold
